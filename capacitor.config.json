@@ -1,0 +1,12 @@
+{
+  "appId": "com.wordfile.app",
+  "appName": "Wordfile",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FAF6EF",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
